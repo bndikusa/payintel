@@ -1,0 +1,6 @@
+invoice_id,customer,description,amount
+INV001,Sunrise Bakery,Monthly flour supply,450.00
+INV002,Green Leaf Cafe,Coffee beans order,220.50
+INV003,Bright Dental,Office cleaning service,300.00
+INV004,Metro Auto Repair,Spare parts delivery,875.25
+INV005,Happy Paws Vet,Pet food restock,150.00
